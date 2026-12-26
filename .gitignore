@@ -1,0 +1,9 @@
+# Secrets et état local : ne jamais publier
+ps5-cle.txt
+*.flag
+*.pem
+*.key
+id_*
+*_ed25519*
+*.shortcut
+.DS_Store
